@@ -1,0 +1,34 @@
+{
+  "mode": "dry-run",
+  "timestamp_utc": "2026-12-26T08:08:54.713317+00:00",
+  "environment": {
+    "python": "3.11.2",
+    "platform": "Linux-6.12.105+-x86_64-with-glibc2.36"
+  },
+  "config": {
+    "model_id": "Aratako/Irodori-TTS-500M-v3",
+    "codec_id": "Aratako/Semantic-DACVAE-Japanese-32dim",
+    "sample_rate_hz": 48000,
+    "prompt_chars": 32,
+    "ode_steps": 24,
+    "batch_size": 1,
+    "num_cards": 1
+  },
+  "metrics": {
+    "harness_overhead_sec": 0.000204,
+    "audio_duration_sec": 4.0,
+    "rtf_note": "Dry-run uses synthetic harness timing, not model inference timing.",
+    "synthetic_rtf": 5.1e-05
+  },
+  "parity_checks": [
+    {
+      "module_name": "synthetic_latent_check",
+      "pcc": 0.9998901304907956,
+      "rmse": 0.014986896240305494,
+      "max_abs_error": 0.05181068181991577,
+      "num_elements": 3200,
+      "threshold_pcc": 0.99,
+      "passed": true
+    }
+  ]
+}
